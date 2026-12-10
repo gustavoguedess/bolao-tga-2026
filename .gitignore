@@ -1,0 +1,10 @@
+# Dependências e dados do servidor local
+local/node_modules/
+local/data/
+
+# Imagens originais baixadas (o site usa as versões tratadas em site/img/)
+capas/
+
+# Sistema
+.DS_Store
+Thumbs.db
