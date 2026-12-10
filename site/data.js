@@ -61,7 +61,7 @@ const G = {
   mha: ["My Hero Academia: All's Justice", "Byking / Bandai Namco", "sg_mha.jpg"],
   legobatman: ["Lego Batman: Legacy of the Dark Knight", "TT Games / WB Games", "sg_legobatman.jpg"],
   switchsports: ["Nintendo Switch Sports Resort", "Nintendo", "nintendo_switch_sports_resort.png"],
-  pokopia: ["Pokémon Pokopia", "Game Freak, Omega Force / Nintendo", "sg_pokopia.jpg"],
+  pokopia: ["Pokémon Pokopia", "Game Freak, Omega Force / Nintendo", "sg_pokopia_v2.jpg"],
   yoshi: ["Yoshi and the Mysterious Book", "Good-Feel / Nintendo", "sg_yoshi.jpg"],
   zoo2: ["Planet Zoo 2", "Frontier Developments", "planet_zoo_2.jpg"],
   sts2: ["Slay the Spire II", "Mega Crit", "sg_sts2.jpg"],
