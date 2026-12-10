@@ -742,7 +742,7 @@ function renderAuth() {
         <label class="field">Seu nome
           <input name="name" maxlength="30" required autocomplete="nickname"></label>
         <label class="field">PIN (4 a 8 números)
-          <input name="pin" type="password" inputmode="numeric" pattern="[0-9]{4,8}" maxlength="8" required autocomplete="off" title="De 4 a 8 números"></label>
+          <input name="pin" inputmode="numeric" pattern="[0-9]{4,8}" maxlength="8" required autocomplete="off" title="De 4 a 8 números"></label>
         ${isNew ? `
           <div class="field">Escolha seu personagem ${charPicker(null)}</div>
           <p class="tiny muted">Use o PIN para entrar em outro aparelho. Não esqueça!</p>` : `
