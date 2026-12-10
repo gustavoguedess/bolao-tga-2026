@@ -230,11 +230,11 @@ function countdownHtml() {
   };
   const lockHint = isAdmin() && !S.settings.locked ? ` · <b>⚠️ Lembre de trancar a votação no Admin</b>` : "";
   if (now < pre) {
-    return `<div class="countdown">⏰ O The Game Awards começa em <b class="cd-time">${left(show - now)}</b>
-      <span class="muted">· pré-show às ${at(pre)} · cerimônia às ${at(show)} (seu horário)</span></div>`;
+    return `<div class="countdown">⏰ O The Game Awards começa em <b class="cd-time">${left(pre - now)}</b>
+      <span class="muted">· pré-show às ${at(pre)}, já com prêmios · cerimônia principal às ${at(show)} (seu horário)</span></div>`;
   }
   if (now < show) {
-    return `<div class="countdown live">🎤 Pré-show rolando! A cerimônia começa em <b class="cd-time">${left(show - now)}</b>
+    return `<div class="countdown live">🔴 O pré-show começou, já com prêmios! A cerimônia principal começa em <b class="cd-time">${left(show - now)}</b>
       <span class="muted">(${at(show)})</span>${lockHint}</div>`;
   }
   if (now < show + 5 * 3600e3) return `<div class="countdown live">🔴 O show começou!${lockHint}</div>`;
