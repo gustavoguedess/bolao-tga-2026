@@ -1,6 +1,6 @@
 import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
 import { SUPABASE_URL, SUPABASE_ANON_KEY } from "./config.js";
-import { CATEGORIES, CATEGORY_POINTS, MIN_VOTERS, CHARACTERS } from "./data.js";
+import { CATEGORIES, CATEGORY_POINTS, MIN_VOTERS, CHARACTERS, PRESHOW_AT, SHOW_AT } from "./data.js";
 
 const sb = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
@@ -40,7 +40,7 @@ function toast(msg, ok = false) {
 
 const profile = (id) => S.profiles.find((p) => p.id === id);
 // Para o admin: nome de exibição + login, quando forem diferentes.
-const adminName = (p) => !p ? "?" : p.login && p.login !== p.name ? `${esc(p.name)} <span class="muted">(login: ${esc(p.login)})</span>` : esc(p.name);
+const adminName = (p) => !p ? "?" : p.login && p.login !== p.name ? `${esc(p.name)} <span class="muted">(usuário: ${esc(p.login)})</span>` : esc(p.name);
 const me = () => (S.myId && profile(S.myId)) || null;
 const isAdmin = () => !!me()?.is_admin;
 const target = () => (isAdmin() && UI.actAs ? UI.actAs : me()?.id);
@@ -192,6 +192,7 @@ function render() {
         `<button class="tab ${UI.tab === id ? "on" : ""}" data-act="tab" data-tab="${id}">${label}</button>`).join("")}</nav>
     </header>
     <main>
+      <div id="countdown">${countdownHtml()}</div>
       ${banners()}
       ${UI.tab === "categorias" ? renderCategories() : ""}
       ${UI.tab === "previsoes" ? renderPredictions() : ""}
@@ -215,6 +216,37 @@ function render() {
   window.scrollTo(0, scrollY);
 }
 
+// ── Contador para o show ──
+
+function countdownHtml() {
+  if (S.settings.finished) return "";
+  const now = Date.now(), pre = Date.parse(PRESHOW_AT), show = Date.parse(SHOW_AT);
+  const at = (t) => new Date(t).toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
+  const left = (ms) => {
+    const t = Math.max(0, Math.floor(ms / 1000));
+    const d = Math.floor(t / 86400), h = Math.floor((t % 86400) / 3600), m = Math.floor((t % 3600) / 60), sec = t % 60;
+    const pad = (n) => String(n).padStart(2, "0");
+    return (d ? `${d}d ` : "") + (d || h ? `${h}h ` : "") + `${pad(m)}min ${pad(sec)}s`;
+  };
+  const lockHint = isAdmin() && !S.settings.locked ? ` · <b>⚠️ Lembre de trancar a votação no Admin</b>` : "";
+  if (now < pre) {
+    return `<div class="countdown">⏰ O The Game Awards começa em <b class="cd-time">${left(show - now)}</b>
+      <span class="muted">· pré-show às ${at(pre)} · cerimônia às ${at(show)} (seu horário)</span></div>`;
+  }
+  if (now < show) {
+    return `<div class="countdown live">🎤 Pré-show rolando! A cerimônia começa em <b class="cd-time">${left(show - now)}</b>
+      <span class="muted">(${at(show)})</span>${lockHint}</div>`;
+  }
+  if (now < show + 5 * 3600e3) return `<div class="countdown live">🔴 O show começou!${lockHint}</div>`;
+  return "";
+}
+
+// Atualiza só o contador a cada segundo (sem redesenhar a página).
+setInterval(() => {
+  const el = document.getElementById("countdown");
+  if (el && S.profiles) el.innerHTML = countdownHtml();
+}, 1000);
+
 function banners() {
   if (!me()) {
     const msg = S.settings.finished ? "🏁 O bolão terminou. Confira o resultado!"
@@ -228,7 +260,7 @@ function banners() {
     out += `<div class="banner ${actingAsOther() ? "warn" : ""} actas">
       <b>Votando como:</b>
       <select data-act="actas">${S.profiles.map((p) =>
-        `<option value="${p.id}" ${p.id === target() ? "selected" : ""}>${esc(p.name)}${p.login !== p.name ? ` (login: ${esc(p.login)})` : ""}${p.id === me().id ? " (você)" : ""}</option>`).join("")}</select>
+        `<option value="${p.id}" ${p.id === target() ? "selected" : ""}>${esc(p.name)}${p.login !== p.name ? ` (usuário: ${esc(p.login)})` : ""}${p.id === me().id ? " (você)" : ""}</option>`).join("")}</select>
       ${actingAsOther() ? `<span class="small">⚠️ Ajuste manual: os votos vão ficar marcados como "ajustado".</span>` : ""}
     </div>`;
   }
@@ -466,7 +498,7 @@ function renderPrediction(p) {
   }
 
   return `
-    <article class="card pred ${locked && p.happened ? "happened" : ""} ${p.annulled ? "annulled" : ""}">
+    <article class="card pred ${locked && !p.annulled ? (p.happened ? "happened" : "not-happened") : ""} ${p.annulled ? "annulled" : ""}">
       <div class="row">
         ${isNew ? `<span class="pill new">nova! vote</span>` : ""}
         ${statusPill}
@@ -704,7 +736,7 @@ function renderAdmin() {
         <div class="list-row">
           ${avatar(p, "lg")}
           <div class="grow"><b>${esc(p.name)}</b> ${p.is_admin ? `<span class="pill">admin</span>` : ""}
-            <div class="small muted">login: <b>${esc(p.login)}</b></div>
+            <div class="small muted">usuário: <b>${esc(p.login)}</b></div>
             <div class="small muted">${CATEGORIES.filter((c) => S.cvotes.some((v) => v.profile_id === p.id && v.category_id === c.id)).length}/${CATEGORIES.length} categorias ·
               ${activePreds().filter((x) => x.author_id === p.id).length} previsões</div></div>
           ${st.locked && !p.is_admin ? `<button class="btn small ${p.unlocked ? "gold" : ""}" data-act="unlock-user" data-u="${p.id}" data-v="${p.unlocked ? "" : "1"}">${p.unlocked ? "🔓 Liberado (trancar)" : "🔓 Reabrir só para ela"}</button>` : ""}
@@ -739,7 +771,7 @@ function renderAuth() {
         <button class="btn small ${!isNew ? "gold" : ""}" data-act="auth-mode" data-m="login">Já tenho cadastro</button>
       </div>
       <form class="card" id="auth-form">
-        <label class="field">Seu nome
+        <label class="field">Seu usuário
           <input name="name" maxlength="30" required autocomplete="nickname"></label>
         <label class="field">PIN (4 a 8 números)
           <input name="pin" inputmode="numeric" pattern="[0-9]{4,8}" maxlength="8" required autocomplete="off" title="De 4 a 8 números"></label>
@@ -862,8 +894,8 @@ function profileModal() {
     <div class="field small">Seu personagem ${charPicker(me().avatar_url)}</div>
     <label class="field small">Nome que aparece no bolão
       <input type="text" name="display" maxlength="30" value="${esc(me().display_name || "")}" placeholder="${esc(me().login)}"></label>
-    <p class="tiny muted">Deixe em branco para usar seu login. Não pode repetir o nome de outra pessoa.</p>
-    <p class="small muted">Para entrar em outro aparelho, use seu <b>login</b> (<b>${esc(me().login)}</b>) e seu PIN. O login não muda.</p>
+    <p class="tiny muted">Deixe em branco para usar seu usuário. Não pode repetir o nome de outra pessoa.</p>
+    <p class="small muted">Para entrar em outro aparelho, use seu <b>usuário</b> (<b>${esc(me().login)}</b>) e seu PIN. O usuário não muda.</p>
     <button type="button" class="btn small danger" data-act="logout">Sair deste aparelho</button>`,
   async (fd) => {
     const display = String(fd.get("display") || "").trim();
@@ -937,12 +969,12 @@ document.addEventListener("click", async (e) => {
       break;
     case "unlock-user": await rpc("admin_set_unlocked", { p_profile: d.u, p_unlocked: !!d.v }); break;
     case "reset-pin": {
-      const pin = prompt(`Novo PIN para ${profile(d.u)?.name} (login: ${profile(d.u)?.login}) — 4 a 8 números:`);
+      const pin = prompt(`Novo PIN para ${profile(d.u)?.name} (usuário: ${profile(d.u)?.login}) — 4 a 8 números:`);
       if (pin) await rpc("admin_reset_pin", { p_profile: d.u, p_pin: pin }, "PIN redefinido.");
       break;
     }
     case "delete-user":
-      if (confirm(`Apagar ${profile(d.u)?.name} (login: ${profile(d.u)?.login}) e todos os votos e previsões dela?`))
+      if (confirm(`Apagar ${profile(d.u)?.name} (usuário: ${profile(d.u)?.login}) e todos os votos e previsões dela?`))
         await rpc("admin_delete_profile", { p_profile: d.u }, "Participante apagado.");
       break;
   }
@@ -983,7 +1015,8 @@ document.addEventListener("submit", async (e) => {
     const args = { p_name: String(fd.get("name")).trim(), p_pin: String(fd.get("pin")) };
     if (fn === "join_pool") args.p_avatar = fd.get("avatar") || null;
     const { data, error } = await sb.rpc(fn, args);
-    if (error) { toast(error.message); return; }
+    // As mensagens do banco falam em "nome"; na tela de entrada o campo se chama "usuário".
+    if (error) { toast(error.message.replace("Nome não encontrado", "Usuário não encontrado").replace("Esse nome já existe", "Esse usuário já existe")); return; }
     if (!data) { toast("PIN incorreto."); return; }
     await load();
     UI.showAuth = false;

@@ -171,6 +171,11 @@ export const CATEGORIES = CATEGORY_DEFS.map(([id, name, ids]) => ({
   }),
 }));
 
+// Horário do The Game Awards 2026 (quinta, 10/12/2026): pré-show 16h30 PT, cerimônia 17h00 PT
+// = 21h30 e 22h00 em Brasília. Fontes: GFinity, Windows Report, GuruGamer.
+export const PRESHOW_AT = "2026-12-11T00:30:00Z";
+export const SHOW_AT = "2026-12-11T01:00:00Z";
+
 export const CATEGORY_POINTS = 1;
 export const MIN_VOTERS = 3;
 
