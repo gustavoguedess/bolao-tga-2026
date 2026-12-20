@@ -1,0 +1,1962 @@
+{
+ "settings": [
+  {
+   "id": 1,
+   "locked": true,
+   "finished": true,
+   "locked_at": "2026-12-11T00:51:48.026Z"
+  }
+ ],
+ "profiles": [
+  {
+   "id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "name": "mrgustavoip",
+   "display_name": "Gustavo Guedes",
+   "avatar_url": "chars/crash_bandicoot_character.jpg",
+   "is_admin": true,
+   "unlocked": false,
+   "created_at": "2026-12-10T17:59:42.657Z"
+  },
+  {
+   "id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "name": "caikelm",
+   "display_name": null,
+   "avatar_url": "chars/jill_valentine.jpg",
+   "is_admin": false,
+   "unlocked": false,
+   "created_at": "2026-12-10T23:12:09.600Z"
+  },
+  {
+   "id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "name": "Nyarla",
+   "display_name": null,
+   "avatar_url": "chars/kirby_character.jpg",
+   "is_admin": false,
+   "unlocked": false,
+   "created_at": "2026-12-10T23:41:56.316Z"
+  },
+  {
+   "id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "name": "Kowalski",
+   "display_name": null,
+   "avatar_url": "chars/steve_minecraft.jpg",
+   "is_admin": false,
+   "unlocked": false,
+   "created_at": "2026-12-11T00:01:15.545Z"
+  },
+  {
+   "id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "name": "Teu Pai",
+   "display_name": null,
+   "avatar_url": "chars/sonic_the_hedgehog_character.jpg",
+   "is_admin": false,
+   "unlocked": false,
+   "created_at": "2026-12-11T00:02:58.267Z"
+  },
+  {
+   "id": "98af6526-4d0f-48f3-958f-06c7a62e74b9",
+   "name": "John Rock",
+   "display_name": null,
+   "avatar_url": "chars/agent_47.jpg",
+   "is_admin": false,
+   "unlocked": false,
+   "created_at": "2026-12-11T00:15:34.585Z"
+  }
+ ],
+ "category_results": [
+  {
+   "category_id": "sports",
+   "nominee_id": "swracer",
+   "updated_at": "2026-12-11T00:34:15.795Z"
+  },
+  {
+   "category_id": "access",
+   "nominee_id": "wolverine",
+   "updated_at": "2026-12-11T00:36:59.949Z"
+  },
+  {
+   "category_id": "esportsgame",
+   "nominee_id": "lol",
+   "updated_at": "2026-12-11T00:43:06.766Z"
+  },
+  {
+   "category_id": "esportsathlete",
+   "nominee_id": "e_yatoro",
+   "updated_at": "2026-12-11T00:43:13.863Z"
+  },
+  {
+   "category_id": "esportsteam",
+   "nominee_id": "t_vitality",
+   "updated_at": "2026-12-11T00:43:34.224Z"
+  },
+  {
+   "category_id": "debut",
+   "nominee_id": "orbitals",
+   "updated_at": "2026-12-11T00:46:30.719Z"
+  },
+  {
+   "category_id": "art",
+   "nominee_id": "zelda",
+   "updated_at": "2026-12-11T00:53:51.120Z"
+  },
+  {
+   "category_id": "usercreation",
+   "nominee_id": "u_dream",
+   "updated_at": "2026-12-11T00:55:21.333Z"
+  },
+  {
+   "category_id": "creator",
+   "nominee_id": "c_speed",
+   "updated_at": "2026-12-11T00:55:47.578Z"
+  },
+  {
+   "category_id": "vr",
+   "nominee_id": "lnvr",
+   "updated_at": "2026-12-11T00:56:18.335Z"
+  },
+  {
+   "category_id": "ongoing",
+   "nominee_id": "witcher3",
+   "updated_at": "2026-12-11T00:58:17.436Z"
+  },
+  {
+   "category_id": "performance",
+   "nominee_id": "p_manni",
+   "updated_at": "2026-12-11T01:10:45.521Z"
+  },
+  {
+   "category_id": "action",
+   "nominee_id": "pbz",
+   "updated_at": "2026-12-11T01:34:15.170Z"
+  },
+  {
+   "category_id": "music",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-11T01:55:52.716Z"
+  },
+  {
+   "category_id": "impact",
+   "nominee_id": "bigwalk",
+   "updated_at": "2026-12-11T02:22:50.677Z"
+  },
+  {
+   "category_id": "fighting",
+   "nominee_id": "tokon",
+   "updated_at": "2026-12-11T02:32:58.354Z"
+  },
+  {
+   "category_id": "audio",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-11T02:33:14.678Z"
+  },
+  {
+   "category_id": "simstrat",
+   "nominee_id": "pokopia",
+   "updated_at": "2026-12-11T02:33:31.088Z"
+  },
+  {
+   "category_id": "indie",
+   "nominee_id": "mina",
+   "updated_at": "2026-12-11T02:40:42.832Z"
+  },
+  {
+   "category_id": "community",
+   "nominee_id": "crimson",
+   "updated_at": "2026-12-11T02:55:44.902Z"
+  },
+  {
+   "category_id": "mobile",
+   "nominee_id": "wwm",
+   "updated_at": "2026-12-11T02:56:07.756Z"
+  },
+  {
+   "category_id": "family",
+   "nominee_id": "pokopia",
+   "updated_at": "2026-12-11T02:56:29.586Z"
+  },
+  {
+   "category_id": "narrative",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-11T02:56:50.519Z"
+  },
+  {
+   "category_id": "rpg",
+   "nominee_id": "dawnwalker",
+   "updated_at": "2026-12-11T03:04:41.986Z"
+  },
+  {
+   "category_id": "direction",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-11T03:16:29.992Z"
+  },
+  {
+   "category_id": "multiplayer",
+   "nominee_id": "bigwalk",
+   "updated_at": "2026-12-11T03:44:27.822Z"
+  },
+  {
+   "category_id": "actionadv",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-11T03:44:45.502Z"
+  },
+  {
+   "category_id": "anticipated",
+   "nominee_id": "witcher4",
+   "updated_at": "2026-12-11T03:45:06.745Z"
+  },
+  {
+   "category_id": "playersvoice",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-11T03:45:30.002Z"
+  },
+  {
+   "category_id": "adaptation",
+   "nominee_id": "a_re",
+   "updated_at": "2026-12-11T03:54:52.941Z"
+  },
+  {
+   "category_id": "goty",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-11T04:11:15.794Z"
+  }
+ ],
+ "category_votes": [
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "goty",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-10T18:49:10.594Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "direction",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-10T18:49:15.692Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "narrative",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-10T18:49:18.191Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "art",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-10T18:49:20.299Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "music",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-10T18:49:24.533Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "audio",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-10T18:49:27.615Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "performance",
+   "nominee_id": "p_manni",
+   "updated_at": "2026-12-10T18:49:29.909Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "impact",
+   "nominee_id": "mixtape",
+   "updated_at": "2026-12-10T18:49:37.656Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "indie",
+   "nominee_id": "mina",
+   "updated_at": "2026-12-10T18:49:56.077Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "ongoing",
+   "nominee_id": "witcher3",
+   "updated_at": "2026-12-10T18:50:11.375Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "community",
+   "nominee_id": "crimson",
+   "updated_at": "2026-12-10T18:50:14.014Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "action",
+   "nominee_id": "onimusha",
+   "updated_at": "2026-12-10T18:51:09.413Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "actionadv",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-10T18:51:14.034Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "fighting",
+   "nominee_id": "2xko",
+   "updated_at": "2026-12-10T18:51:27.406Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "family",
+   "nominee_id": "pokopia",
+   "updated_at": "2026-12-10T18:51:32.110Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "simstrat",
+   "nominee_id": "pokopia",
+   "updated_at": "2026-12-10T18:51:36.851Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "sports",
+   "nominee_id": "swracer",
+   "updated_at": "2026-12-10T18:51:43.052Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "multiplayer",
+   "nominee_id": "meccha",
+   "updated_at": "2026-12-10T18:51:57.609Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "access",
+   "nominee_id": "fh6",
+   "updated_at": "2026-12-10T18:52:02.584Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "anticipated",
+   "nominee_id": "witcher4",
+   "updated_at": "2026-12-10T18:52:07.756Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "playersvoice",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-10T18:54:32.018Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "adaptation",
+   "nominee_id": "a_edgerunners",
+   "updated_at": "2026-12-10T18:54:38.441Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "esportsgame",
+   "nominee_id": "valorant",
+   "updated_at": "2026-12-10T18:55:04.695Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "creator",
+   "nominee_id": "c_speed",
+   "updated_at": "2026-12-10T18:55:23.006Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "debut",
+   "nominee_id": "orbitals",
+   "updated_at": "2026-12-10T18:55:59.302Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "mobile",
+   "nominee_id": "wwm",
+   "updated_at": "2026-12-10T18:57:50.036Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "vr",
+   "nominee_id": "itr2",
+   "updated_at": "2026-12-10T18:57:58.592Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "rpg",
+   "nominee_id": "fe",
+   "updated_at": "2026-12-10T18:58:04.699Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "esportsathlete",
+   "nominee_id": "e_donk",
+   "updated_at": "2026-12-10T18:58:32.575Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "esportsteam",
+   "nominee_id": "t_spirit",
+   "updated_at": "2026-12-10T18:58:37.299Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "access",
+   "nominee_id": "fh6",
+   "updated_at": "2026-12-10T23:44:39.781Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "category_id": "usercreation",
+   "nominee_id": "u_ttk",
+   "updated_at": "2026-12-10T19:44:59.419Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "goty",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-10T23:12:19.750Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "narrative",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-10T23:12:38.636Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "audio",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-10T23:13:05.227Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "performance",
+   "nominee_id": "p_manni",
+   "updated_at": "2026-12-10T23:13:09.387Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "rpg",
+   "nominee_id": "fe",
+   "updated_at": "2026-12-11T00:24:34.676Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "impact",
+   "nominee_id": "cairn",
+   "updated_at": "2026-12-10T23:13:44.095Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "indie",
+   "nominee_id": "mewgenics",
+   "updated_at": "2026-12-10T23:13:48.401Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "ongoing",
+   "nominee_id": "nms",
+   "updated_at": "2026-12-10T23:13:56.805Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "community",
+   "nominee_id": "crimson",
+   "updated_at": "2026-12-10T23:14:05.442Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "mobile",
+   "nominee_id": "mho",
+   "updated_at": "2026-12-10T23:14:12.438Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "action",
+   "nominee_id": "pbz",
+   "updated_at": "2026-12-10T23:14:20.414Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "actionadv",
+   "nominee_id": "007",
+   "updated_at": "2026-12-10T23:14:25.620Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "fighting",
+   "nominee_id": "2xko",
+   "updated_at": "2026-12-10T23:14:39.002Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "family",
+   "nominee_id": "legobatman",
+   "updated_at": "2026-12-10T23:14:48.957Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "simstrat",
+   "nominee_id": "swzero",
+   "updated_at": "2026-12-10T23:14:53.703Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "sports",
+   "nominee_id": "swracer",
+   "updated_at": "2026-12-10T23:14:56.659Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "multiplayer",
+   "nominee_id": "orbitals",
+   "updated_at": "2026-12-10T23:15:01.487Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "access",
+   "nominee_id": "wolverine",
+   "updated_at": "2026-12-10T23:15:04.857Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "anticipated",
+   "nominee_id": "witcher4",
+   "updated_at": "2026-12-10T23:15:09.386Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "playersvoice",
+   "nominee_id": "zelda",
+   "updated_at": "2026-12-10T23:15:24.683Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "adaptation",
+   "nominee_id": "a_re",
+   "updated_at": "2026-12-10T23:15:34.427Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "esportsgame",
+   "nominee_id": "lol",
+   "updated_at": "2026-12-10T23:15:43.839Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "creator",
+   "nominee_id": "c_cellbit",
+   "updated_at": "2026-12-10T23:15:53.410Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "direction",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-10T23:41:59.924Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "goty",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-10T23:42:04.650Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "narrative",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-10T23:42:09.570Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "art",
+   "nominee_id": "control",
+   "updated_at": "2026-12-10T23:42:16.057Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "music",
+   "nominee_id": "ace8",
+   "updated_at": "2026-12-10T23:42:26.048Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "audio",
+   "nominee_id": "ace8",
+   "updated_at": "2026-12-10T23:42:28.635Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "performance",
+   "nominee_id": "p_manni",
+   "updated_at": "2026-12-10T23:42:35.081Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "impact",
+   "nominee_id": "bigwalk",
+   "updated_at": "2026-12-10T23:42:48.497Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "indie",
+   "nominee_id": "bigwalk",
+   "updated_at": "2026-12-10T23:43:01.521Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "debut",
+   "nominee_id": "dressmaker",
+   "updated_at": "2026-12-10T23:43:22.456Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "ongoing",
+   "nominee_id": "nms",
+   "updated_at": "2026-12-10T23:43:29.273Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "community",
+   "nominee_id": "warframe",
+   "updated_at": "2026-12-10T23:43:39.783Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "mobile",
+   "nominee_id": "wwm",
+   "updated_at": "2026-12-10T23:43:49.795Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "vr",
+   "nominee_id": "itr2",
+   "updated_at": "2026-12-10T23:43:59.300Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "action",
+   "nominee_id": "ace8",
+   "updated_at": "2026-12-10T23:44:03.799Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "actionadv",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-10T23:44:08.950Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "rpg",
+   "nominee_id": "fe",
+   "updated_at": "2026-12-10T23:44:13.638Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "fighting",
+   "nominee_id": "2xko",
+   "updated_at": "2026-12-10T23:44:16.153Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "family",
+   "nominee_id": "legobatman",
+   "updated_at": "2026-12-10T23:44:19.693Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "simstrat",
+   "nominee_id": "sts2",
+   "updated_at": "2026-12-10T23:44:22.543Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "sports",
+   "nominee_id": "swracer",
+   "updated_at": "2026-12-10T23:44:30.659Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "multiplayer",
+   "nominee_id": "meccha",
+   "updated_at": "2026-12-10T23:44:34.616Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "anticipated",
+   "nominee_id": "witcher4",
+   "updated_at": "2026-12-10T23:44:44.381Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "usercreation",
+   "nominee_id": "u_aero",
+   "updated_at": "2026-12-10T23:44:51.421Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "playersvoice",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-10T23:44:54.548Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "adaptation",
+   "nominee_id": "a_re",
+   "updated_at": "2026-12-10T23:45:00.964Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "esportsgame",
+   "nominee_id": "valorant",
+   "updated_at": "2026-12-10T23:45:04.935Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "esportsathlete",
+   "nominee_id": "e_chovy",
+   "updated_at": "2026-12-10T23:45:09.473Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "esportsteam",
+   "nominee_id": "t_loud",
+   "updated_at": "2026-12-10T23:45:18.700Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "category_id": "creator",
+   "nominee_id": "c_cellbit",
+   "updated_at": "2026-12-10T23:45:56.508Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "category_id": "goty",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-11T00:01:20.567Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "usercreation",
+   "nominee_id": "u_aero",
+   "updated_at": "2026-12-10T23:55:13.825Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "category_id": "direction",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-11T00:01:31.831Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "category_id": "narrative",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-11T00:01:45.057Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "category_id": "art",
+   "nominee_id": "zelda",
+   "updated_at": "2026-12-11T00:01:51.425Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "category_id": "music",
+   "nominee_id": "zelda",
+   "updated_at": "2026-12-11T00:01:56.133Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "category_id": "audio",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-11T00:02:03.083Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "direction",
+   "nominee_id": "control",
+   "updated_at": "2026-12-11T00:02:04.454Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "category_id": "performance",
+   "nominee_id": "p_manni",
+   "updated_at": "2026-12-11T00:02:18.967Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "art",
+   "nominee_id": "control",
+   "updated_at": "2026-12-11T00:02:20.354Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "category_id": "impact",
+   "nominee_id": "mixtape",
+   "updated_at": "2026-12-11T00:02:35.609Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "category_id": "indie",
+   "nominee_id": "mina",
+   "updated_at": "2026-12-11T00:02:39.312Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "category_id": "debut",
+   "nominee_id": "orbitals",
+   "updated_at": "2026-12-11T00:02:48.984Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "category_id": "ongoing",
+   "nominee_id": "witcher3",
+   "updated_at": "2026-12-11T00:02:53.444Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "category_id": "community",
+   "nominee_id": "nms",
+   "updated_at": "2026-12-11T00:02:58.140Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "category_id": "mobile",
+   "nominee_id": "pokechamp",
+   "updated_at": "2026-12-11T00:03:58.785Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "category_id": "action",
+   "nominee_id": "ace8",
+   "updated_at": "2026-12-11T00:04:57.354Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "category_id": "actionadv",
+   "nominee_id": "zelda",
+   "updated_at": "2026-12-11T00:05:08.802Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "category_id": "rpg",
+   "nominee_id": "fe",
+   "updated_at": "2026-12-11T00:05:12.046Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "category_id": "fighting",
+   "nominee_id": "avatar",
+   "updated_at": "2026-12-11T00:05:16.007Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "goty",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-11T00:05:17.834Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "category_id": "family",
+   "nominee_id": "bigwalk",
+   "updated_at": "2026-12-11T00:05:33.299Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "direction",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-11T00:05:35.206Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "category_id": "simstrat",
+   "nominee_id": "mewgenics",
+   "updated_at": "2026-12-11T00:06:05.666Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "category_id": "sports",
+   "nominee_id": "switchsports",
+   "updated_at": "2026-12-11T00:06:13.485Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "category_id": "multiplayer",
+   "nominee_id": "bigwalk",
+   "updated_at": "2026-12-11T00:06:18.847Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "category_id": "access",
+   "nominee_id": "acbf",
+   "updated_at": "2026-12-11T00:06:31.093Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "category_id": "anticipated",
+   "nominee_id": "ff7r3",
+   "updated_at": "2026-12-11T00:06:37.855Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "category_id": "playersvoice",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-11T00:07:34.640Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "category_id": "adaptation",
+   "nominee_id": "a_edgerunners",
+   "updated_at": "2026-12-11T00:07:37.475Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "category_id": "creator",
+   "nominee_id": "c_speed",
+   "updated_at": "2026-12-11T00:07:57.893Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "narrative",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-11T00:08:10.914Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "art",
+   "nominee_id": "zelda",
+   "updated_at": "2026-12-11T00:08:20.067Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "music",
+   "nominee_id": "zelda",
+   "updated_at": "2026-12-11T00:08:35.992Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "audio",
+   "nominee_id": "ace8",
+   "updated_at": "2026-12-11T00:08:52.534Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "performance",
+   "nominee_id": "p_manni",
+   "updated_at": "2026-12-11T00:10:03.384Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "impact",
+   "nominee_id": "mixtape",
+   "updated_at": "2026-12-11T00:10:58.949Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "debut",
+   "nominee_id": "orbitals",
+   "updated_at": "2026-12-11T00:12:08.121Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "indie",
+   "nominee_id": "mina",
+   "updated_at": "2026-12-11T00:14:13.747Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "ongoing",
+   "nominee_id": "nms",
+   "updated_at": "2026-12-11T00:14:16.214Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "community",
+   "nominee_id": "nms",
+   "updated_at": "2026-12-11T00:14:24.539Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "vr",
+   "nominee_id": "lnvr",
+   "updated_at": "2026-12-11T00:14:48.612Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "mobile",
+   "nominee_id": "pokechamp",
+   "updated_at": "2026-12-11T00:15:32.152Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "98af6526-4d0f-48f3-958f-06c7a62e74b9",
+   "category_id": "goty",
+   "nominee_id": "zelda",
+   "updated_at": "2026-12-11T00:15:47.624Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "action",
+   "nominee_id": "pbz",
+   "updated_at": "2026-12-11T00:15:51.819Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "98af6526-4d0f-48f3-958f-06c7a62e74b9",
+   "category_id": "direction",
+   "nominee_id": "pragmata",
+   "updated_at": "2026-12-11T00:16:41.963Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "actionadv",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-11T00:16:43.261Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "rpg",
+   "nominee_id": "fe",
+   "updated_at": "2026-12-11T00:16:52.963Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "98af6526-4d0f-48f3-958f-06c7a62e74b9",
+   "category_id": "narrative",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-11T00:16:56.811Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "fighting",
+   "nominee_id": "invincible",
+   "updated_at": "2026-12-11T00:17:00.216Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "family",
+   "nominee_id": "pokopia",
+   "updated_at": "2026-12-11T00:17:12.756Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "98af6526-4d0f-48f3-958f-06c7a62e74b9",
+   "category_id": "art",
+   "nominee_id": "mouse",
+   "updated_at": "2026-12-11T00:17:15.948Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "simstrat",
+   "nominee_id": "zoo2",
+   "updated_at": "2026-12-11T00:17:21.558Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "sports",
+   "nominee_id": "switchsports",
+   "updated_at": "2026-12-11T00:17:28.298Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "multiplayer",
+   "nominee_id": "meccha",
+   "updated_at": "2026-12-11T00:17:40.259Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "access",
+   "nominee_id": "rhythm",
+   "updated_at": "2026-12-11T00:17:50.794Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "music",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-11T00:17:53.813Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "98af6526-4d0f-48f3-958f-06c7a62e74b9",
+   "category_id": "music",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-11T00:17:57.215Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "anticipated",
+   "nominee_id": "ff7r3",
+   "updated_at": "2026-12-11T00:18:04.809Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "98af6526-4d0f-48f3-958f-06c7a62e74b9",
+   "category_id": "audio",
+   "nominee_id": "ace8",
+   "updated_at": "2026-12-11T00:18:04.918Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "playersvoice",
+   "nominee_id": "gta6",
+   "updated_at": "2026-12-11T00:18:08.940Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "adaptation",
+   "nominee_id": "a_mario",
+   "updated_at": "2026-12-11T00:18:20.220Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "98af6526-4d0f-48f3-958f-06c7a62e74b9",
+   "category_id": "performance",
+   "nominee_id": "p_liam",
+   "updated_at": "2026-12-11T00:19:07.272Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "esportsgame",
+   "nominee_id": "cs2",
+   "updated_at": "2026-12-11T00:19:21.701Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "98af6526-4d0f-48f3-958f-06c7a62e74b9",
+   "category_id": "impact",
+   "nominee_id": "lis",
+   "updated_at": "2026-12-11T00:19:28.045Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "esportsathlete",
+   "nominee_id": "e_chovy",
+   "updated_at": "2026-12-11T00:19:36.777Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "esportsteam",
+   "nominee_id": "t_loud",
+   "updated_at": "2026-12-11T00:19:41.921Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "creator",
+   "nominee_id": "c_cellbit",
+   "updated_at": "2026-12-11T00:19:49.386Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "98af6526-4d0f-48f3-958f-06c7a62e74b9",
+   "category_id": "indie",
+   "nominee_id": "densha",
+   "updated_at": "2026-12-11T00:19:50.866Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "98af6526-4d0f-48f3-958f-06c7a62e74b9",
+   "category_id": "debut",
+   "nominee_id": "dressmaker",
+   "updated_at": "2026-12-11T00:20:09.100Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "57b67545-9abc-406c-8e63-711a6dd5a7fe",
+   "category_id": "usercreation",
+   "nominee_id": "u_aero",
+   "updated_at": "2026-12-11T00:20:14.205Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "98af6526-4d0f-48f3-958f-06c7a62e74b9",
+   "category_id": "ongoing",
+   "nominee_id": "nms",
+   "updated_at": "2026-12-11T00:20:44.140Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "98af6526-4d0f-48f3-958f-06c7a62e74b9",
+   "category_id": "community",
+   "nominee_id": "helldivers",
+   "updated_at": "2026-12-11T00:21:00.292Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "category_id": "debut",
+   "nominee_id": "dressmaker",
+   "updated_at": "2026-12-11T00:21:06.906Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "98af6526-4d0f-48f3-958f-06c7a62e74b9",
+   "category_id": "mobile",
+   "nominee_id": "mho",
+   "updated_at": "2026-12-11T00:21:21.291Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "98af6526-4d0f-48f3-958f-06c7a62e74b9",
+   "category_id": "vr",
+   "nominee_id": "thiefvr",
+   "updated_at": "2026-12-11T00:21:35.937Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "98af6526-4d0f-48f3-958f-06c7a62e74b9",
+   "category_id": "action",
+   "nominee_id": "onimusha",
+   "updated_at": "2026-12-11T00:22:26.248Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "98af6526-4d0f-48f3-958f-06c7a62e74b9",
+   "category_id": "actionadv",
+   "nominee_id": "control",
+   "updated_at": "2026-12-11T00:23:27.224Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "98af6526-4d0f-48f3-958f-06c7a62e74b9",
+   "category_id": "rpg",
+   "nominee_id": "ffres",
+   "updated_at": "2026-12-11T00:24:59.747Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "98af6526-4d0f-48f3-958f-06c7a62e74b9",
+   "category_id": "fighting",
+   "nominee_id": "avatar",
+   "updated_at": "2026-12-11T00:26:10.046Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "98af6526-4d0f-48f3-958f-06c7a62e74b9",
+   "category_id": "family",
+   "nominee_id": "legobatman",
+   "updated_at": "2026-12-11T00:27:46.740Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "98af6526-4d0f-48f3-958f-06c7a62e74b9",
+   "category_id": "simstrat",
+   "nominee_id": "zoo2",
+   "updated_at": "2026-12-11T00:28:38.322Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "98af6526-4d0f-48f3-958f-06c7a62e74b9",
+   "category_id": "sports",
+   "nominee_id": "fh6",
+   "updated_at": "2026-12-11T00:29:47.082Z",
+   "adjusted": false
+  },
+  {
+   "profile_id": "98af6526-4d0f-48f3-958f-06c7a62e74b9",
+   "category_id": "multiplayer",
+   "nominee_id": "meccha",
+   "updated_at": "2026-12-11T00:30:04.488Z",
+   "adjusted": false
+  }
+ ],
+ "predictions": [
+  {
+   "id": "a7930ac8-ae61-4225-9008-c6067c60a9ea",
+   "author_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "text": "Half Life 3 vai ser anunciado",
+   "created_at": "2026-12-10T18:01:06.430Z",
+   "removed": false,
+   "removed_reason": null,
+   "merged_into": null,
+   "happened": false,
+   "annulled": false,
+   "adjusted": false
+  },
+  {
+   "id": "98c51dba-36cf-4dc8-8b76-510ce4962bad",
+   "author_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "text": "Trailer novo de Fable",
+   "created_at": "2026-12-10T18:02:00.406Z",
+   "removed": false,
+   "removed_reason": null,
+   "merged_into": null,
+   "happened": false,
+   "annulled": false,
+   "adjusted": false
+  },
+  {
+   "id": "226eb6fd-3abb-4fe7-8da8-e31580ef5fe6",
+   "author_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "text": "Anúncio de Data de The Witcher 4",
+   "created_at": "2026-12-10T18:02:50.378Z",
+   "removed": false,
+   "removed_reason": null,
+   "merged_into": null,
+   "happened": false,
+   "annulled": false,
+   "adjusted": false
+  },
+  {
+   "id": "5e10afa5-7221-43fc-aeeb-957f4352b2b3",
+   "author_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "text": "Anúncio de GTA 6 para PC",
+   "created_at": "2026-12-10T18:03:51.063Z",
+   "removed": false,
+   "removed_reason": null,
+   "merged_into": null,
+   "happened": false,
+   "annulled": false,
+   "adjusted": false
+  },
+  {
+   "id": "39d725b4-ce4e-4e73-834b-ebf617b3c22c",
+   "author_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "text": "ALIEN ISOLATION 2",
+   "created_at": "2026-12-11T00:12:50.942Z",
+   "removed": false,
+   "removed_reason": null,
+   "merged_into": null,
+   "happened": false,
+   "annulled": false,
+   "adjusted": false
+  },
+  {
+   "id": "dd6add0c-5aef-4ea2-9e2f-66db79a40b0d",
+   "author_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "text": "SOULSLIKE CHINÊS",
+   "created_at": "2026-12-11T00:13:05.824Z",
+   "removed": false,
+   "removed_reason": null,
+   "merged_into": null,
+   "happened": false,
+   "annulled": false,
+   "adjusted": false
+  },
+  {
+   "id": "16605d0e-3a43-4f97-bdfb-bb7826d74ba1",
+   "author_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "text": "Trailer de Persona 6 e anuncio de remake de 1 e 2",
+   "created_at": "2026-12-11T00:13:43.952Z",
+   "removed": false,
+   "removed_reason": null,
+   "merged_into": null,
+   "happened": false,
+   "annulled": false,
+   "adjusted": false
+  },
+  {
+   "id": "ffa07cd0-46df-4673-8010-c50353abb558",
+   "author_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "text": "SMASH 6",
+   "created_at": "2026-12-11T00:13:48.206Z",
+   "removed": false,
+   "removed_reason": null,
+   "merged_into": null,
+   "happened": false,
+   "annulled": false,
+   "adjusted": false
+  },
+  {
+   "id": "d2339d65-80fb-4d83-835f-8fbc564a574a",
+   "author_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "text": "MORTAL KOMBAT 9 REMASTER",
+   "created_at": "2026-12-11T00:14:21.205Z",
+   "removed": false,
+   "removed_reason": null,
+   "merged_into": null,
+   "happened": false,
+   "annulled": false,
+   "adjusted": false
+  },
+  {
+   "id": "86825227-0e99-4f47-a571-cc652c8fa115",
+   "author_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "text": "Cameo do Reggie (ex-presidente da Nintendo)",
+   "created_at": "2026-12-11T00:15:22.956Z",
+   "removed": false,
+   "removed_reason": null,
+   "merged_into": null,
+   "happened": false,
+   "annulled": false,
+   "adjusted": false
+  },
+  {
+   "id": "a0640e18-818d-4552-9324-05341cb9667d",
+   "author_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "text": "Edward Elric no Guilty Gear Strive",
+   "created_at": "2026-12-11T00:15:44.514Z",
+   "removed": false,
+   "removed_reason": null,
+   "merged_into": null,
+   "happened": false,
+   "annulled": false,
+   "adjusted": false
+  },
+  {
+   "id": "05a124ec-f6be-4c57-b5fb-ad1b6b7be6ac",
+   "author_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "text": "Roland no GG Strive",
+   "created_at": "2026-12-11T00:16:03.540Z",
+   "removed": false,
+   "removed_reason": null,
+   "merged_into": null,
+   "happened": false,
+   "annulled": false,
+   "adjusted": false
+  },
+  {
+   "id": "00b26529-ab51-418d-b034-80cfda69a148",
+   "author_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "text": "TIM SWEENEY SENDO ASSASSINADO",
+   "created_at": "2026-12-11T00:27:07.952Z",
+   "removed": false,
+   "removed_reason": null,
+   "merged_into": null,
+   "happened": false,
+   "annulled": false,
+   "adjusted": false
+  },
+  {
+   "id": "1a6d30be-43b8-4995-9542-b1b9d14057a1",
+   "author_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "text": "TIM SWEENEY SENDO ASSASSINADO",
+   "created_at": "2026-12-11T00:27:07.571Z",
+   "removed": true,
+   "removed_reason": "admin",
+   "merged_into": null,
+   "happened": false,
+   "annulled": false,
+   "adjusted": false
+  },
+  {
+   "id": "394bf94a-8f03-4fcb-b05f-94a2686091c6",
+   "author_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "text": "Sem anúncios da Nintendo",
+   "created_at": "2026-12-11T00:14:14.187Z",
+   "removed": false,
+   "removed_reason": null,
+   "merged_into": null,
+   "happened": true,
+   "annulled": false,
+   "adjusted": false
+  },
+  {
+   "id": "d5f24648-166e-4df8-8f2c-2d6969214eee",
+   "author_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "text": "Reveal do novo jogo de luta da Netherrealm Studios",
+   "created_at": "2026-12-11T00:14:02.931Z",
+   "removed": false,
+   "removed_reason": null,
+   "merged_into": null,
+   "happened": true,
+   "annulled": false,
+   "adjusted": false
+  },
+  {
+   "id": "432db0ff-80a9-4ee8-80e8-dc4af8582885",
+   "author_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "text": "Trailer do Novo jogo da From Software",
+   "created_at": "2026-12-11T00:12:26.601Z",
+   "removed": false,
+   "removed_reason": null,
+   "merged_into": null,
+   "happened": true,
+   "annulled": false,
+   "adjusted": false
+  }
+ ],
+ "prediction_votes": [
+  {
+   "prediction_id": "a7930ac8-ae61-4225-9008-c6067c60a9ea",
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "vote": false,
+   "updated_at": "2026-12-10T18:01:06.430Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "98c51dba-36cf-4dc8-8b76-510ce4962bad",
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "vote": true,
+   "updated_at": "2026-12-10T18:02:00.406Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "226eb6fd-3abb-4fe7-8da8-e31580ef5fe6",
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "vote": true,
+   "updated_at": "2026-12-10T18:02:50.378Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "5e10afa5-7221-43fc-aeeb-957f4352b2b3",
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "vote": true,
+   "updated_at": "2026-12-10T18:03:51.063Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "432db0ff-80a9-4ee8-80e8-dc4af8582885",
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "vote": true,
+   "updated_at": "2026-12-11T00:12:26.601Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "39d725b4-ce4e-4e73-834b-ebf617b3c22c",
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "vote": true,
+   "updated_at": "2026-12-11T00:12:50.942Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "432db0ff-80a9-4ee8-80e8-dc4af8582885",
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "vote": true,
+   "updated_at": "2026-12-11T00:12:55.209Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "dd6add0c-5aef-4ea2-9e2f-66db79a40b0d",
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "vote": true,
+   "updated_at": "2026-12-11T00:13:07.868Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "a7930ac8-ae61-4225-9008-c6067c60a9ea",
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "vote": false,
+   "updated_at": "2026-12-11T00:13:36.665Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "98c51dba-36cf-4dc8-8b76-510ce4962bad",
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "vote": true,
+   "updated_at": "2026-12-11T00:13:39.968Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "16605d0e-3a43-4f97-bdfb-bb7826d74ba1",
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "vote": true,
+   "updated_at": "2026-12-11T00:13:43.952Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "226eb6fd-3abb-4fe7-8da8-e31580ef5fe6",
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "vote": false,
+   "updated_at": "2026-12-11T00:13:44.975Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "5e10afa5-7221-43fc-aeeb-957f4352b2b3",
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "vote": true,
+   "updated_at": "2026-12-11T00:13:49.212Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "ffa07cd0-46df-4673-8010-c50353abb558",
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "vote": true,
+   "updated_at": "2026-12-11T00:13:49.957Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "39d725b4-ce4e-4e73-834b-ebf617b3c22c",
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "vote": true,
+   "updated_at": "2026-12-11T00:13:51.701Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "dd6add0c-5aef-4ea2-9e2f-66db79a40b0d",
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "vote": true,
+   "updated_at": "2026-12-11T00:13:53.841Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "16605d0e-3a43-4f97-bdfb-bb7826d74ba1",
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "vote": false,
+   "updated_at": "2026-12-11T00:13:57.419Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "ffa07cd0-46df-4673-8010-c50353abb558",
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "vote": false,
+   "updated_at": "2026-12-11T00:14:00.332Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "d5f24648-166e-4df8-8f2c-2d6969214eee",
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "vote": true,
+   "updated_at": "2026-12-11T00:14:02.931Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "d5f24648-166e-4df8-8f2c-2d6969214eee",
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "vote": true,
+   "updated_at": "2026-12-11T00:14:10.781Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "d5f24648-166e-4df8-8f2c-2d6969214eee",
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "vote": true,
+   "updated_at": "2026-12-11T00:14:11.431Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "394bf94a-8f03-4fcb-b05f-94a2686091c6",
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "vote": true,
+   "updated_at": "2026-12-11T00:14:14.187Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "394bf94a-8f03-4fcb-b05f-94a2686091c6",
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "vote": false,
+   "updated_at": "2026-12-11T00:14:21.619Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "d2339d65-80fb-4d83-835f-8fbc564a574a",
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "vote": true,
+   "updated_at": "2026-12-11T00:14:23.522Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "86825227-0e99-4f47-a571-cc652c8fa115",
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "vote": true,
+   "updated_at": "2026-12-11T00:15:22.956Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "394bf94a-8f03-4fcb-b05f-94a2686091c6",
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "vote": false,
+   "updated_at": "2026-12-11T00:15:24.785Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "a0640e18-818d-4552-9324-05341cb9667d",
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "vote": true,
+   "updated_at": "2026-12-11T00:15:44.514Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "05a124ec-f6be-4c57-b5fb-ad1b6b7be6ac",
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "vote": true,
+   "updated_at": "2026-12-11T00:16:03.540Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "86825227-0e99-4f47-a571-cc652c8fa115",
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "vote": true,
+   "updated_at": "2026-12-11T00:16:18.470Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "a0640e18-818d-4552-9324-05341cb9667d",
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "vote": true,
+   "updated_at": "2026-12-11T00:16:21.071Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "05a124ec-f6be-4c57-b5fb-ad1b6b7be6ac",
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "vote": false,
+   "updated_at": "2026-12-11T00:16:25.539Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "98c51dba-36cf-4dc8-8b76-510ce4962bad",
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "vote": true,
+   "updated_at": "2026-12-11T00:16:37.893Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "a7930ac8-ae61-4225-9008-c6067c60a9ea",
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "vote": true,
+   "updated_at": "2026-12-11T00:16:56.469Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "1a6d30be-43b8-4995-9542-b1b9d14057a1",
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "vote": true,
+   "updated_at": "2026-12-11T00:27:07.571Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "00b26529-ab51-418d-b034-80cfda69a148",
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "vote": true,
+   "updated_at": "2026-12-11T00:27:07.952Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "00b26529-ab51-418d-b034-80cfda69a148",
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "vote": true,
+   "updated_at": "2026-12-11T00:27:14.855Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "00b26529-ab51-418d-b034-80cfda69a148",
+   "profile_id": "cd83549f-8842-4a81-9fc8-68b7e3557170",
+   "vote": true,
+   "updated_at": "2026-12-11T00:27:49.752Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "00b26529-ab51-418d-b034-80cfda69a148",
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "vote": false,
+   "updated_at": "2026-12-11T00:51:21.639Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "1a6d30be-43b8-4995-9542-b1b9d14057a1",
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "vote": false,
+   "updated_at": "2026-12-11T00:51:24.048Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "05a124ec-f6be-4c57-b5fb-ad1b6b7be6ac",
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "vote": false,
+   "updated_at": "2026-12-11T00:51:27.130Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "a0640e18-818d-4552-9324-05341cb9667d",
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "vote": false,
+   "updated_at": "2026-12-11T00:51:28.996Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "86825227-0e99-4f47-a571-cc652c8fa115",
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "vote": false,
+   "updated_at": "2026-12-11T00:51:33.580Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "d2339d65-80fb-4d83-835f-8fbc564a574a",
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "vote": true,
+   "updated_at": "2026-12-11T00:51:38.699Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "d5f24648-166e-4df8-8f2c-2d6969214eee",
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "vote": false,
+   "updated_at": "2026-12-11T00:51:43.046Z",
+   "adjusted": false
+  },
+  {
+   "prediction_id": "394bf94a-8f03-4fcb-b05f-94a2686091c6",
+   "profile_id": "5c3ba07f-17c0-422c-acb6-79aac0ad14aa",
+   "vote": false,
+   "updated_at": "2026-12-11T04:18:36.432Z",
+   "adjusted": true
+  }
+ ],
+ "reports": [],
+ "flags": [
+  {
+   "prediction_id": "16605d0e-3a43-4f97-bdfb-bb7826d74ba1",
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "claim": true,
+   "note": null,
+   "created_at": "2026-12-11T04:18:24.040Z"
+  },
+  {
+   "prediction_id": "432db0ff-80a9-4ee8-80e8-dc4af8582885",
+   "profile_id": "627e5f6d-e511-408b-b3c0-f4a85a67d9a8",
+   "claim": true,
+   "note": null,
+   "created_at": "2026-12-11T04:18:33.380Z"
+  },
+  {
+   "prediction_id": "394bf94a-8f03-4fcb-b05f-94a2686091c6",
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "claim": true,
+   "note": null,
+   "created_at": "2026-12-11T04:18:34.461Z"
+  },
+  {
+   "prediction_id": "d5f24648-166e-4df8-8f2c-2d6969214eee",
+   "profile_id": "304d77ba-326e-47f6-b2f8-2e39ffcbaf52",
+   "claim": true,
+   "note": null,
+   "created_at": "2026-12-11T04:18:49.009Z"
+  }
+ ]
+}

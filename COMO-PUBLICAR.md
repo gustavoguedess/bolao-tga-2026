@@ -1,5 +1,7 @@
 # Como colocar o Bolão TGA 2026 no ar
 
+> **Histórico.** Isto descreve a versão ao vivo, com banco de dados. Depois do show o site virou estático (dados em `site/snapshot.json`) e é publicado no GitHub Pages: veja o README.
+
 ## Rodar no seu PC (para testar e programar)
 Não precisa de Supabase nem de conta nenhuma.
 

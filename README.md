@@ -2,31 +2,28 @@
 
 Bolão entre amigos para o The Game Awards 2026: cada pessoa vota em quem ganha cada categoria e faz previsões do que vai ser anunciado no show. Rankings separados para categorias e previsões, painel de admin para trancar a votação e marcar resultados ao vivo.
 
+> **O bolão terminou.** O site agora é estático e só de consulta: os dados foram congelados em `site/snapshot.json` e ele é publicado no GitHub Pages a cada push na `main` (`.github/workflows/pages.yml`).
+
 ## Estrutura
 
 | Pasta | O que é |
 |---|---|
-| `site/` | O site (HTML/CSS/JS puro, sem build). É o que vai para a hospedagem. |
-| `supabase/schema.sql` | Banco de dados com todas as regras (rode uma vez no Supabase). |
-| `local/` | Servidor para testar no seu PC sem Supabase (`npm install && npm start`). |
+| `site/` | O site (HTML/CSS/JS puro, sem build). É o que vai para o GitHub Pages. |
+| `site/snapshot.json` | Os dados finais do bolão (participantes, votos, resultados, previsões), exportados do banco. |
+| `site/static-client.js` | Imita o supabase-js lendo o `snapshot.json`; qualquer escrita é recusada. |
+| `supabase/schema.sql` | Banco de dados da versão ao vivo (histórico). |
+| `local/` | Servidor da versão ao vivo (Node + Postgres/PGlite), usado no Render durante o show (histórico). |
 | `PLANO.md` | Regras do bolão e decisões de design. |
-| `COMO-PUBLICAR.md` | Passo a passo para rodar local e publicar. |
+| `COMO-PUBLICAR.md` | Como a versão ao vivo era publicada (histórico). |
 
-## Rodar no PC
+## Ver no PC
+
+Qualquer servidor estático serve, por exemplo:
 
 ```
-cd local
-npm install
-npm start        # http://localhost:3000
+cd site
+python3 -m http.server 8000     # http://localhost:8000
 ```
-
-## Publicar
-
-1. Crie um projeto no [Supabase](https://supabase.com), ative "Allow anonymous sign-ins" e rode `supabase/schema.sql` no SQL Editor.
-2. Preencha `site/config.js` com a Project URL e a chave anon public.
-3. Publique a pasta `site/` como site estático (Render, Netlify, GitHub Pages...).
-
-Detalhes em [COMO-PUBLICAR.md](COMO-PUBLICAR.md).
 
 ## Créditos das imagens
 

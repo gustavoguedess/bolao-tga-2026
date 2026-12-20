@@ -1,8 +1,8 @@
-import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
-import { SUPABASE_URL, SUPABASE_ANON_KEY } from "./config.js";
+// O bolão terminou: os dados vêm congelados de snapshot.json (ver static-client.js).
+import { createClient } from "./static-client.js";
 import { CATEGORIES, CATEGORY_POINTS, MIN_VOTERS, CHARACTERS, PRESHOW_AT, SHOW_AT } from "./data.js";
 
-const sb = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+const sb = createClient();
 
 // ───────────────────────── Estado ─────────────────────────
 
@@ -186,7 +186,7 @@ function render() {
         <div class="spacer"></div>
         ${me()
           ? `<button class="me" data-act="profile" title="Seu perfil">${avatar(me(), "lg")}<span class="me-name">${esc(me().name)}</span></button>`
-          : `<button class="btn gold" data-act="show-auth">Entrar para participar</button>`}
+          : st.finished ? "" : `<button class="btn gold" data-act="show-auth">Entrar para participar</button>`}
       </div>
       <nav class="tabs">${tabs.map(([id, label]) =>
         `<button class="tab ${UI.tab === id ? "on" : ""}" data-act="tab" data-tab="${id}">${label}</button>`).join("")}</nav>
@@ -1027,10 +1027,6 @@ document.addEventListener("submit", async (e) => {
 // ───────────────────────── Início ─────────────────────────
 
 async function start() {
-  if (SUPABASE_URL.startsWith("COLE_AQUI")) {
-    $("#app").innerHTML = `<div class="auth card">Configure o Supabase em <code>config.js</code>.</div>`;
-    return;
-  }
   const { data: { session } } = await sb.auth.getSession();
   S.uid = session?.user.id || null;
   await load();
